@@ -3,12 +3,12 @@
 @font-face { font-family: "Instrument Sans"; src: url("instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
 
 /* ---------- Colors, sampled from the photos ---------- */
-.work    { --bg: #0b1029; --text: #f1ebe4; --soft: #b9b8c6; --line: #2d3352; --accent: #d79a5b; --btn: #f1ebe4; --btn-text: #0b1029; } /* navy tee, walnut */
-.socials { --bg: #32161a; --text: #f6ebe4; --soft: #d3b5ad; --line: #5c3235; --accent: #e3a869; --btn: #f6ebe4; --btn-text: #32161a; } /* oxblood leather */
+.work    { --bg: #14211a; --text: #f3f1e6; --soft: #b9c4b4; --line: #34463a; --accent: #b5cf6b; --btn: #f3f1e6; --btn-text: #14211a; } /* garden wall */
+.socials { --bg: #15302f; --text: #f7f0e2; --soft: #b7c9c2; --line: #345350; --accent: #e6b04e; --btn: #f7f0e2; --btn-text: #15302f; } /* temple teal and gold */
 .lucas   { --bg: #34322f; --text: #f5f1e8; --soft: #c9c4b8; --line: #55524c; --accent: #eda25c; --btn: #eda25c; --btn-text: #26221c; } /* charcoal tee, golden hour */
 .bier    { --bg: #eaa62a; --text: #2b1705; --soft: #4d2c0b; --line: #bd7c12; --accent: #2b1705; --btn: #2b1705; --btn-text: #fff6df; } /* lager */
 
-.home    { --bg: #32161a; --text: #f6ebe4; --soft: #d3b5ad; --line: #5c3235; --accent: #e3a869; }
+.home    { --bg: #14211a; --text: #f3f1e6; --soft: #b9c4b4; --line: #34463a; --accent: #e6b04e; }
 
 /* ---------- Base ---------- */
 * { box-sizing: border-box; }
@@ -61,7 +61,7 @@ body.bier { background: #fffaf0; } /* so the phone's status bar matches the foam
 .pair a { position: relative; text-decoration: none; overflow: hidden; }
 .pair img { display: block; width: 100%; height: min(60svh, 40rem); object-fit: cover; object-position: 50% 20%; }
 .pair a + a img { object-position: 74% 20%; }
-.pair a::after { content: ""; position: absolute; inset: 60% 0 0; background: linear-gradient(transparent, rgb(20 8 10 / .85)); }
+.pair a::after { content: ""; position: absolute; inset: 60% 0 0; background: linear-gradient(transparent, rgb(8 14 10 / .85)); }
 .pair h2 { position: absolute; z-index: 1; left: 1.1rem; bottom: .9rem; margin: 0; font-size: 1.9rem; }
 .pair a:hover h2 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
 
