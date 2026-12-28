@@ -44,11 +44,14 @@ svg { width: 1.6rem; height: 1.6rem; flex: none; fill: currentColor; }
 /* ---------- Bier Kameraden page: foam on top, lager below ---------- */
 .foam { background: #fffaf0; padding: 2.25rem 1.5rem 1.25rem; }
 .foam > div { max-width: 36rem; margin: 0 auto; }
-.foam-edge { display: block; width: 100%; height: 46px; fill: #fffaf0; }
+body.bier { background: #fffaf0; } /* so the phone's status bar matches the foam */
+.foam-edge { display: block; width: 100%; height: 46px; fill: #fffaf0; background: var(--bg); }
 .faces { display: flex; margin-bottom: 1.25rem; }
 .faces img { width: 92px; height: 92px; border-radius: 50%; border: 4px solid #fffaf0; }
 .faces img + img { margin-left: -16px; }
 .pour { max-width: 39rem; margin: 0 auto; padding: .25rem 1.5rem 3rem; }
+/* stretches the lager color to both edges of the screen */
+.pour { background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
 .note { margin-top: 2rem; font-size: .94rem; color: var(--soft); }
 
 /* ---------- Home page: one photo each ---------- */
